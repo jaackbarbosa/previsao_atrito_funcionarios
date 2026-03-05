@@ -60,7 +60,7 @@ O modelo final está disponível para interação por meio do aplicativo Streaml
 - Visualizar predições do modelo;
 - Apoiar decisões estratégicas de retenção.
 
-[![streamlit app](https://img.shields.io/badge/-Streamlit%20app-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)]()
+[![streamlit app](https://img.shields.io/badge/-Streamlit%20app-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)](https://previsaoatritofuncionarios.streamlit.app)
 
 ---
 ## 📊 Conclusão
